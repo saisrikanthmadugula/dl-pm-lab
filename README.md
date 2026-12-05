@@ -1,6 +1,6 @@
 # dl-pm-lab: auto-tagging seller photos
 
-A hands-on deep learning lab for product managers, built live with Claude Code behind a build graph in which **every product decision is a gate**.
+A hands-on deep learning lab for product managers, built live with Claude Code/Google Gemini behind a build graph in which **every product decision is a gate**.
 
 ## The problem
 
