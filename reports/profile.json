@@ -1,0 +1,77 @@
+{
+  "dataset": "Fashion-MNIST",
+  "num_classes": 10,
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "image_shape": [
+    28,
+    28
+  ],
+  "counts": {
+    "train": 60000,
+    "test": 10000,
+    "total": 70000
+  },
+  "class_balance": {
+    "T-shirt/top": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Trouser": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Pullover": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Dress": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Coat": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Sandal": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Shirt": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Sneaker": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Bag": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    },
+    "Ankle boot": {
+      "train": 6000,
+      "test": 1000,
+      "total": 7000
+    }
+  }
+}
