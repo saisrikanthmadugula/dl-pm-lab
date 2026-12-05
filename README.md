@@ -1,6 +1,6 @@
 # dl-pm-lab: auto-tagging seller photos
 
-A hands-on deep learning lab for product managers, built live with Claude Code behind a build graph in which **every product decision is a gate**.
+A hands-on deep learning lab for product managers, built live with Claude Code/Google Gemini behind a build graph in which **every product decision is a gate**.
 
 ## The problem
 
@@ -25,7 +25,3 @@ python3 harness/node_done.py --next      # what the graph says is ready
 ```
 
 Python 3.11 or later. Training runs on a laptop CPU or Apple GPU in a few minutes.
-
-## Current decisions
-
-- **D0.1:** `baseline_first` (10,000 photos/day, 3,000 human review capacity/day).
