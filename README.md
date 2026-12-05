@@ -25,3 +25,7 @@ python3 harness/node_done.py --next      # what the graph says is ready
 ```
 
 Python 3.11 or later. Training runs on a laptop CPU or Apple GPU in a few minutes.
+
+## Current decisions
+
+- **D0.1:** `baseline_first` (10,000 photos/day, 3,000 human review capacity/day).
