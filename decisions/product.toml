@@ -7,11 +7,11 @@
 [D0]
 question = "What do we build first to auto-tag 10,000 seller photos a day?"
 options = "baseline_first | cnn_first | buy_vision_api | keep_humans_only"
-choice = "TBD"
-photos_per_day = "TBD"
-review_capacity_per_day = "TBD"
-rationale = "TBD"
-decided_by = "TBD"
+choice = "baseline_first"
+photos_per_day = 10000
+review_capacity_per_day = 3000
+rationale = "we need the baseline_first to identify the benchmark for model (ANN/CNN) to beat"
+decided_by = "Sai Srikanth Madugula"
 
 [D1]
 question = "How do we keep the test score honest while we build?"
